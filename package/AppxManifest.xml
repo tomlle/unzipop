@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities" xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3" IgnorableNamespaces="uap uap3 rescap">
+  <Identity Name="tomlle.UnziPop" Publisher="CN=1D289087-5C3B-4EFA-9410-93EF40941529" Version="1.0.0.0" ProcessorArchitecture="x64" />
+  <Properties><DisplayName>UnziPop</DisplayName><PublisherDisplayName>tomlle</PublisherDisplayName><Logo>Assets\StoreLogo.png</Logo><Description>Double-click ZIP files to extract into their own folders without opening another window.</Description></Properties>
+  <Dependencies><TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0"/></Dependencies>
+  <Resources><Resource Language="en-us"/><Resource Language="ja-jp"/></Resources>
+  <Applications>
+    <Application Id="UnziPop" Executable="UnziPop.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="UnziPop" Description="Extract ZIP archives quietly" BackgroundColor="transparent" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png"/>
+      <Extensions><uap:Extension Category="windows.fileTypeAssociation" Executable="UnziPop.exe" EntryPoint="Windows.FullTrustApplication"><uap3:FileTypeAssociation Name="unzipop" Parameters="&quot;%1&quot;"><uap:DisplayName>ZIP archive</uap:DisplayName><uap:Logo>Assets\Square44x44Logo.png</uap:Logo><uap:SupportedFileTypes><uap:FileType>.zip</uap:FileType></uap:SupportedFileTypes></uap3:FileTypeAssociation></uap:Extension></Extensions>
+    </Application>
+  </Applications>
+  <Capabilities><rescap:Capability Name="runFullTrust"/></Capabilities>
+</Package>
+

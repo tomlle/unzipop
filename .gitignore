@@ -1,0 +1,42 @@
+# Build outputs and SDK tools
+/release/
+/tools/
+/build-*/
+/src/bin/
+/src/obj/
+*.exe
+*.dll
+*.pdb
+*.msix
+*.msixupload
+*.appx
+*.appxupload
+*.msixbundle
+*.zip
+# Local development and design history
+/archive/
+/design-review/
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+/tests/*-results.json
+/tests/*-QA.json
+/tests/UnziPop-register-*/
+/tests/UnziPop-shell-*/
+/tests/activation-fixture/
+# Credentials, signing material and local configuration
+.env
+.env.*
+*.user
+*.suo
+*.pfx
+*.p12
+*.key
+*.pem
+*.snk
+*.cer
+*.crt
+*.log
+Thumbs.db
+Desktop.ini
